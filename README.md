@@ -1,6 +1,6 @@
 # gm-i-am-over-18 
 
-![icon](https://github.com/tsaiid/gm-i-am-over-18/raw/master/icon48.png) 
+![icon](https://github.com/tsaiid/gm-i-am-over-18/raw/main/icon48.png) 
 
 A greasemonkey script to automatically hide the "I'm over 18" declaration.
 

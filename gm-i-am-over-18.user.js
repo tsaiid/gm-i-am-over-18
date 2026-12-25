@@ -6,8 +6,8 @@
 // @run-at          document-idle
 // @version         0.4.20251204.3
 // @description     Automatically agrees the "I'm over 18" declaration.
-// @icon            https://raw.githubusercontent.com/tsaiid/gm-i-am-over-18/master/icon48.png
-// @icon64          https://raw.githubusercontent.com/tsaiid/gm-i-am-over-18/master/icon64.png
+// @icon            https://raw.githubusercontent.com/tsaiid/gm-i-am-over-18/main/icon48.png
+// @icon64          https://raw.githubusercontent.com/tsaiid/gm-i-am-over-18/main/icon64.png
 // @license         MIT
 // @copyright       2016, I-Ta Tsai (http://tsai.it/)
 // @contributor     craftwar
